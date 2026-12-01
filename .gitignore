@@ -1,0 +1,31 @@
+ Build and package directories
+dist
+dist-*
+cabal-dev
+.hsenv
+.cabal-sandbox/
+cabal.sandbox.config
+.stack-work/
+cabal.project.local
+cabal.project.local~
+.ghc.environment.*
+
+# Compiled, interface, and HIE files
+*.o
+*.hi
+*.hie
+*.chi
+*.chs.h
+*.dyn_o
+*.dyn_hi
+
+# Coverage, profiling, and test artifacts
+.hpc
+*.prof
+*.aux
+*.hp
+*.eventlog
+.HTF/
+
+# Textfiles to prevent input from being committed
+**/*.txt
