@@ -13,6 +13,7 @@ library
   hs-source-dirs: src 
   exposed-modules: Util 
                    Day01
+                   Day02
 
 executable aoc
   import: shared
